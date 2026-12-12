@@ -1,20 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" fill="none">
+  <defs>
+    <linearGradient id="area-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6edf3" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#e6edf3" stop-opacity="0" />
+    </linearGradient>
+  </defs>
   <style>
     text { font-family: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
   </style>
-  <rect width="960" height="190" fill="#0d1117"/>
+  <rect width="960" height="260" fill="#0d1117" />
 
-  <!-- Eyebrow -->
-  <rect x="4" y="20" width="9" height="9" rx="1.5" fill="#ff6a45"/>
-  <text x="21" y="29" font-size="14.5" font-weight="600" fill="#8b949e">Mohamed El Hansali</text>
-  <text x="956" y="29" font-size="14.5" font-weight="500" fill="#8b949e" text-anchor="end">Casablanca, Morocco</text>
+  <!-- Left editorial typography -->
+  <rect x="24" y="48" width="8" height="8" rx="1.5" fill="#ff6a45" />
+  <text x="40" y="56.5" font-size="13.5" font-weight="500" fill="#8b949e">Software &amp; AI engineering</text>
 
-  <!-- Headline -->
-  <text x="4" y="80" font-size="36" font-weight="600" letter-spacing="-0.025em" fill="#f0f6fc">Software, computer vision, and data systems.</text>
-  <rect x="4" y="100" width="280" height="2" rx="1" fill="#ff6a45"/>
+  <text x="24" y="114" font-size="42" font-weight="600" letter-spacing="-0.03em" fill="#f0f6fc">Systems built for</text>
+  <text x="24" y="160" font-size="42" font-weight="600" letter-spacing="-0.03em" fill="#f0f6fc">the real world.</text>
 
-  <!-- Subtitles -->
-  <text x="4" y="136" font-size="17" font-weight="400" fill="#b1bac4">Software &amp; AI Engineer at New Tech Automotive  ·  Al Akhawayn University (CS, Business minor)</text>
-  <text x="4" y="164" font-size="14.5" font-weight="400" fill="#8b949e">Born and raised in Saudi Arabia  ·  Arabic (native), English (fluent), French (basic)</text>
-  <line x1="4" y1="186" x2="956" y2="186" stroke="#21262d" stroke-width="1"/>
+  <rect x="24" y="184" width="48" height="2" rx="1" fill="#ff6a45" />
+  <text x="24" y="216" font-size="15" font-weight="400" fill="#9ca3af">Computer vision  ·  Data systems  ·  Production software</text>
+
+  <!-- Right Kinetic / Apple minimal signal & forecast visual -->
+  <line x1="520" y1="66" x2="936" y2="66" stroke="#1e2636" stroke-width="1" />
+  <line x1="520" y1="114" x2="936" y2="114" stroke="#1e2636" stroke-width="1" />
+  <line x1="520" y1="162" x2="936" y2="162" stroke="#1e2636" stroke-width="1" />
+  <line x1="520" y1="210" x2="936" y2="210" stroke="#1e2636" stroke-width="1" />
+  <line x1="768" y1="48" x2="768" y2="224" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" />
+
+  <polygon points="536,188 574,172 614,180 654,156 692,146 730,138 768,128 768,210 536,210" fill="url(#area-dark)" />
+  <polygon points="768,128 808,112 848,96 886,78 922,56 922,94 886,108 848,118 808,126 768,128" fill="#e6edf3" fill-opacity="0.11" />
+
+  <path d="M 536 188 L 574 172 L 614 180 L 654 156 L 692 146 L 730 138 L 768 128" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 768 128 L 808 119 L 848 107 L 886 93 L 922 75" stroke="#e6edf3" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <circle cx="808" cy="119" r="3.5" fill="#0d1117" stroke="#e6edf3" stroke-width="1.8" />
+  <circle cx="848" cy="107" r="3.5" fill="#0d1117" stroke="#e6edf3" stroke-width="1.8" />
+  <circle cx="886" cy="93" r="3.5" fill="#0d1117" stroke="#e6edf3" stroke-width="1.8" />
+  <circle cx="922" cy="75" r="3.5" fill="#0d1117" stroke="#e6edf3" stroke-width="1.8" />
+
+  <circle cx="768" cy="128" r="11" fill="#ff6a45" opacity="0.2" />
+  <circle cx="768" cy="128" r="4.5" fill="#ff6a45" />
 </svg>
