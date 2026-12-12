@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" fill="none">
+  <defs>
+    <pattern id="bp-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e4e9f2" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'Instrument Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="310" rx="14" fill="#ffffff" stroke="#d8dfe9" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="308" rx="13" fill="url(#bp-light)" opacity="0.65"/>
+
+  <!-- Top bar -->
+  <rect x="44" y="24" width="12" height="12" rx="2.5" fill="#ff4b26"/>
+  <text x="66" y="35" font-size="14" font-weight="600" fill="#101828">Mohamed El Hansali</text>
+  <text x="1156" y="35" font-size="13" font-weight="500" fill="#475467" text-anchor="end">Casablanca, Morocco  ·  Software &amp; AI Engineer</text>
+  <line x1="44" y1="54" x2="1156" y2="54" stroke="#d8dfe9" stroke-width="1"/>
+
+  <!-- Left column -->
+  <text x="44" y="92" font-size="12.5" font-weight="500" fill="#656f84">Engineering portfolio</text>
+  <text x="44" y="130" font-size="29" font-weight="600" letter-spacing="-0.02em" fill="#101828">Production software, computer vision,</text>
+  <text x="44" y="166" font-size="29" font-weight="600" letter-spacing="-0.02em" fill="#101828">and data systems.</text>
+  <rect x="44" y="185" width="540" height="2" rx="1" fill="#ff4b26"/>
+
+  <text x="44" y="216" font-size="14" font-weight="500" fill="#101828">Software &amp; AI Engineer at New Tech Automotive  ·  B.Sc. Computer Science (Business minor)</text>
+  <text x="44" y="241" font-size="13.5" font-weight="400" fill="#475467">Focused on software and models that hold up on noisy real-world inputs, from street plates</text>
+  <text x="44" y="261" font-size="13.5" font-weight="400" fill="#475467">and garage repair invoices to multi-channel retail banking records.</text>
+  <text x="44" y="290" font-size="12" font-weight="500" fill="#656f84">Al Akhawayn University  ·  Arabic (native), English (fluent), French (basic)</text>
+
+  <!-- Right Core Areas panel -->
+  <rect x="734" y="76" width="422" height="214" rx="10" fill="#f6f8fb" stroke="#c5cddb" stroke-width="1"/>
+  <text x="756" y="102" font-size="13" font-weight="600" fill="#101828">Core areas</text>
+  <line x1="756" y1="115" x2="1136" y2="115" stroke="#d8dfe9" stroke-width="1"/>
+  <text x="756" y="148" font-size="12" font-weight="600" fill="#656f84">01</text><circle cx="786" cy="144" r="3.8" fill="#6b4de6"/><text x="800" y="148" font-size="13.5" font-weight="600" fill="#101828">Vision &amp; OCR</text><text x="1136" y="148" font-size="12" font-weight="400" fill="#475467" text-anchor="end">PyTorch, YOLO, OpenCV, ONNX</text><line x1="756" y1="161" x2="1136" y2="161" stroke="#d8dfe9" stroke-width="1"/><text x="756" y="184" font-size="12" font-weight="600" fill="#656f84">02</text><circle cx="786" cy="180" r="3.8" fill="#2067dd"/><text x="800" y="184" font-size="13.5" font-weight="600" fill="#101828">Data &amp; ML</text><text x="1136" y="184" font-size="12" font-weight="400" fill="#475467" text-anchor="end">SQL, dbt, DuckDB, LightGBM</text><line x1="756" y1="197" x2="1136" y2="197" stroke="#d8dfe9" stroke-width="1"/><text x="756" y="220" font-size="12" font-weight="600" fill="#656f84">03</text><circle cx="786" cy="216" r="3.8" fill="#0a7e54"/><text x="800" y="220" font-size="13.5" font-weight="600" fill="#101828">Applications</text><text x="1136" y="220" font-size="12" font-weight="400" fill="#475467" text-anchor="end">FastAPI, TypeScript, React, Next.js</text><line x1="756" y1="233" x2="1136" y2="233" stroke="#d8dfe9" stroke-width="1"/><text x="756" y="256" font-size="12" font-weight="600" fill="#656f84">04</text><circle cx="786" cy="252" r="3.8" fill="#ce3818"/><text x="800" y="256" font-size="13.5" font-weight="600" fill="#101828">Delivery</text><text x="1136" y="256" font-size="12" font-weight="400" fill="#475467" text-anchor="end">PostgreSQL, Docker, GCP, CI/CD</text>
+</svg>
